@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=360&text=no+pain+no+gain&fontSize=70&fontAlign=50&fontAlignY=50&desc=Happy+Coding+Day&descSize=20&descAlign=50&descAlignY=60)
+![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=360&text=no+pain+no+gain&fontSize=70&fontAlign=50&fontAlignY=50&desc=Hello!&descSize=20&descAlign=50&descAlignY=60)
 
 
 ### 🦾 Skills
